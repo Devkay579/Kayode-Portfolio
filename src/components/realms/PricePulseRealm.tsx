@@ -27,8 +27,9 @@ const PricePulseRealm = () => (
         'Account registration and profile management',
         'Moderation tools for quality contributions',
       ],
-      liveUrl: 'https://pricepulse-demo.vercel.app',
-      repoUrl: 'https://github.com/yourusername/price-pulse',
+      // Not hosted yet — uncomment when live.
+      // liveUrl: 'https://pricepulse-demo.vercel.app',
+      // repoUrl: 'https://github.com/yourusername/price-pulse',
     }}
   />
 );
