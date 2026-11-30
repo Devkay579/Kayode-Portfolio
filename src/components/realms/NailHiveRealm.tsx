@@ -8,7 +8,14 @@ const NailHiveRealm = () => (
       year: '2026',
       role: 'Full Stack Developer',
       tag: 'Salon Booking',
-      accent: '#2C5F4A',
+      skin: 'salon',
+      tagline: 'A luxury nail studio, bookable in a few taps instead of a long DM thread.',
+      highlights: [
+        { value: '5', label: 'Booking steps' },
+        { value: '20%', label: 'Deposit to confirm' },
+        { value: 'Daily', label: 'Reminder emails' },
+        { value: 'PWA', label: 'Installs on a phone' },
+      ],
       image: { src: '/projects/nailhive.jpg', alt: 'THENAILHIVE homepage hero section' },
       description:
         'THENAILHIVE is a booking and business platform for a luxury nail studio in Lagos. Clients browse the menu and gallery, pick a service, length and extras (or tap "Book this look" on a gallery design), choose an open slot and book online with a 20% deposit. The owner runs appointments, payments, clients, messages, gallery, reviews and revenue from a private admin dashboard that installs on a phone as an app.',
@@ -48,6 +55,7 @@ const NailHiveRealm = () => (
           'Clients see prices, pick a slot and book without waiting on a DM, and the owner manages the whole business from a phone-installable dashboard with automatic reminders and a year-end revenue report.',
       },
       liveUrl: 'https://thenailhive.vercel.app',
+      repoUrl: 'https://github.com/Devkay579/thenailhive',
       gallery: [
         { src: '/projects/nailhive.jpg', alt: 'THENAILHIVE homepage hero with Book an Appointment and View Gallery buttons', caption: 'Homepage' },
         { src: '/projects/nailhive-services.jpg', alt: 'THENAILHIVE services page with prices by nail length', caption: 'Services & prices' },

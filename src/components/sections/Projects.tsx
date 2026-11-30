@@ -13,19 +13,19 @@ const projects = [
     shortDesc: 'Memory hacking game',
     longDesc: 'A psychological game where you recall codes under pressure, with adaptive difficulty and distractions.',
     tags: ['React', 'NestJS', 'PostgreSQL'],
-    image: '/projects/ghost.jpg', 
-    color: '#2C5F4A',
+    image: '/projects/ghost.jpg',
+    color: '#050705',
   },
   {
     id: 'price',
     title: 'Price Pulse',
     year: '2026',
     role: 'Full Stack Developer',
-    shortDesc: 'Product-based price tracking platform',
-    longDesc: 'A NestJS + React product system for tracking prices, collecting user contributions, and scoring credibility, with account management.',
+    shortDesc: 'Crowdsourced price tracker for Nigeria',
+    longDesc: 'A NestJS + React app where shoppers report prices across 15 states and 97 cities. It computes 7- and 30-day averages, flags price spikes, and scores each price by contributor credibility, volume and recency.',
     tags: ['React', 'NestJS', 'PostgreSQL'],
-    image: '/projects/price.jpg', 
-    color: '#2C5F4A',
+    image: '/projects/price.jpg',
+    color: '#0E1614',
   },
   {
     id: 'upnorth',
@@ -36,7 +36,7 @@ const projects = [
     longDesc: 'A Next.js + Supabase store for Northern Nigerian snacks, with search, a persistent cart, Paystack checkout, printable receipts, and an admin dashboard for products and orders.',
     tags: ['Next.js', 'Supabase', 'Paystack', 'Zustand'],
     image: '/projects/upnorth-treats.jpg',
-    color: '#2C5F4A',
+    color: '#7A5A1F',
   },
   {
     id: 'port2',
@@ -47,7 +47,7 @@ const projects = [
     longDesc: 'A Next.js + Prisma hotel system with live availability search, double-booking-safe reservations priced in Naira, and a protected admin dashboard for occupancy, check-ins/outs, room types and guest messages.',
     tags: ['Next.js', 'PostgreSQL', 'Prisma', 'Auth.js'],
     image: '/projects/alafia-suites.jpg',
-    color: '#2C5F4A',
+    color: '#143D33',
   },
   {
     id: 'nailhive',
@@ -58,7 +58,7 @@ const projects = [
     longDesc: 'A Next.js + Supabase salon app with a step-by-step booking wizard, "book this look" from the gallery, deposit tracking, automated email reminders, an installable PWA, and an admin dashboard for bookings, clients, messages and revenue.',
     tags: ['Next.js', 'Supabase', 'Tailwind'],
     image: '/projects/nailhive.jpg',
-    color: '#2C5F4A',
+    color: '#6D2231',
   },
   {
     id: 'port1',
@@ -69,7 +69,7 @@ const projects = [
     longDesc: 'A responsive portfolio for a Lagos social media manager, with an experience timeline, skills, certifications, a CV download, a Formspree contact form and light/dark mode.',
     tags: ['React', 'TypeScript', 'Tailwind', 'Framer'],
     image: '/projects/aletan-folaranmi.jpg',
-    color: '#2C5F4A',
+    color: '#2563EB',
   },
 ];
 
@@ -112,8 +112,11 @@ const Projects = () => {
                   >
                     <div className="relative flex-1 min-h-0 bg-forest/10 overflow-hidden">
                       {brokenImages.has(project.id) ? (
-                        <div className="absolute inset-0 grid place-items-center bg-gradient-to-br from-forest to-forest-dark">
-                          <span className="font-display italic text-5xl text-paper/90">{project.title}</span>
+                        <div
+                          className="absolute inset-0 grid place-items-center"
+                          style={{ background: `linear-gradient(135deg, ${project.color}, #1E4A3A)` }}
+                        >
+                          <span className="font-display italic text-5xl text-paper/90 px-6 text-center">{project.title}</span>
                         </div>
                       ) : (
                         <img
@@ -125,7 +128,10 @@ const Projects = () => {
                         />
                       )}
                       {/* Decorative corner */}
-                      <div className="absolute top-0 right-0 w-14 h-14 bg-forest clip-path-corner" />
+                      <div
+                        className="absolute top-0 right-0 w-14 h-14 clip-path-corner"
+                        style={{ backgroundColor: project.color }}
+                      />
                     </div>
                     <div className="px-6 py-5 border-t border-ink/[0.06]">
                       <div className="flex items-baseline justify-between gap-4">

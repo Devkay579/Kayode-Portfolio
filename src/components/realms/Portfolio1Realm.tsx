@@ -8,7 +8,22 @@ const Portfolio1Realm = () => (
       year: '2026',
       role: 'Frontend Developer',
       tag: 'Portfolio',
-      accent: '#2C5F4A',
+      skin: 'editorial',
+      tagline: 'One link a social media manager can send to any brand.',
+      highlights: [
+        { value: '7', label: 'Page sections' },
+        { value: '2', label: 'Colour themes' },
+        { value: '1 click', label: 'CV download' },
+        { value: '0', label: 'Servers to maintain' },
+      ],
+      story: {
+        brief:
+          'A Lagos social media manager needed one place to send brands: who they are, where they have worked, what they can do and how to reach them.',
+        approach:
+          'React 19 and TypeScript on Vite, with Tailwind v4 design tokens driving light and dark themes. The theme choice is saved in the browser, an IntersectionObserver highlights the section in view, and Formspree handles the contact form so there is no backend to run.',
+        outcome:
+          'A fast single-page site with an experience timeline, grouped skills, certifications, a one-click CV download and a working contact form, live at aletan-folaranmi.vercel.app.',
+      },
       image: { src: '/projects/aletan-folaranmi.jpg', alt: 'Aletan Folaranmi portfolio hero section' },
       description:
         'A personal brand site for a Lagos-based social media manager. It presents their experience, education, skills and certifications, with a downloadable CV and a contact form, so brands can see the work and get in touch in one place. Clean typography, subtle motion and a light/dark theme keep it polished on any screen.',

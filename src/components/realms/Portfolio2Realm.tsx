@@ -8,7 +8,22 @@ const Portfolio2Realm = () => (
       year: '2026',
       role: 'Full Stack Developer',
       tag: 'Hotel Booking',
-      accent: '#2C5F4A',
+      skin: 'hotel',
+      tagline: 'A boutique hotel booking engine, with the front desk built in.',
+      highlights: [
+        { value: '5', label: 'Guest pages' },
+        { value: '4', label: 'Admin areas' },
+        { value: '3', label: 'Booking stages' },
+        { value: 'Live', label: 'Availability search' },
+      ],
+      story: {
+        brief:
+          'Alafia Suites is a fictional 40-room hotel in Victoria Island, built to prove out a real booking engine: availability guests can trust, and a back office staff could run the day from.',
+        approach:
+          'Next.js 15 with server components and route handlers, Prisma over PostgreSQL, and Auth.js staff login behind middleware. Availability is room units minus overlapping bookings, and it is re-checked inside the booking request, so the last unit can\'t be sold twice.',
+        outcome:
+          'Guests search by dates and party size, book without an account and get a confirmation code. Staff see today\'s arrivals, departures and occupancy, move bookings through check-in and check-out, edit room types and read messages.',
+      },
       image: { src: '/projects/alafia-suites.jpg', alt: 'Alafia Suites homepage hero' },
       description:
         'Alafia Suites is a hotel management system for a fictional 40-room boutique hotel in Victoria Island, Lagos. Guests search live availability by dates and party size and book a room in a minute, without an account. Staff sign in to a protected dashboard to run the front desk: today\'s check-ins and check-outs, occupancy, the booking lifecycle, room types and pricing, and contact-form messages.',

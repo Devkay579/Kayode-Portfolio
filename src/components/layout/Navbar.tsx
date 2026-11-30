@@ -10,6 +10,8 @@ const Navbar = () => {
   const { muted, toggleMute } = useSoundStore();
   const location = useLocation();
   const isHome = location.pathname === '/';
+  // Case studies with a dark skin get a dark navbar so it doesn't clash.
+  const isDark = ['/realm/ghost', '/realm/price'].includes(location.pathname);
   const sectionHref = (id: string) => (isHome ? `#${id}` : `/#${id}`);
 
   useEffect(() => {
@@ -32,7 +34,9 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        isScrolled
+        isDark
+          ? 'dark-nav bg-black/70 backdrop-blur-md border-b border-white/10'
+          : isScrolled
           ? 'bg-paper/85 backdrop-blur-md border-b border-ink/[0.08]'
           : 'bg-transparent border-b border-transparent'
       }`}
