@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# Kayode Ogbetah — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio: who I am, where I've worked, and the projects I've
+built and shipped.
 
-Currently, two official plugins are available:
+## Projects
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Each project opens into its own "realm", a case-study page styled like the
+product itself rather than a shared template.
 
-## React Compiler
+| Project | What it is | Realm |
+| --- | --- | --- |
+| Ghost Code | Psychological memory game with server-side scoring and a leaderboard | `/realm/ghost` |
+| Price Pulse | Crowdsourced price tracker covering 15 Nigerian states | `/realm/price` |
+| UpNorth Treats | Online store with Paystack checkout | `/realm/upnorth` |
+| Alafia Suites | Hotel booking site with an admin dashboard | `/realm/port2` |
+| The Nail Hive | Salon booking site | `/realm/nailhive` |
+| Aletan Folaranmi | Portfolio website for a professional | `/realm/port1` |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+- React 19 + TypeScript, built with Vite
+- Tailwind CSS
+- Framer Motion for animation
+- React Router for the realm pages
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Structure
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+  components/
+    sections/   Home page sections: Hero, About, Experience, Projects, Skills, Education, Contact
+    realms/     One file per project, plus RealmLayout and realmThemes (per-project skins)
+    layout/     Navbar and Footer
+    ui/         Shared pieces: cursor, particles, headings, progress bars
+public/projects/  Project screenshots
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+To add a project, create a realm file with its data, pick or add a skin in
+`realmThemes.ts`, and register the route in `App.tsx`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Running locally
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev      # start the dev server
+npm run build    # type-check and build for production
 ```
+
+Deployed on Vercel.
